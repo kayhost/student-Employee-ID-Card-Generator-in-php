@@ -64,7 +64,7 @@ This project was originally written in 2022 as a learning project. This update f
 
 The UI was also rebuilt: the old version mixed Bootstrap 4 + DataTables CDN scripts; the new UI is one self-contained stylesheet with a modern sidebar dashboard.
 
-## Requirements
+## Requirements needed
 
 - PHP 8.0+ with `mysqli` extension
 - MySQL 5.7+ / MariaDB 10.3+
